@@ -14,7 +14,7 @@
 
 <img alt="Du code sobre, des interfaces soignées" src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3000&pause=1400&color=B08A4E&center=true&vCenter=true&width=560&height=44&lines=Du+code+sobre%2C+des+interfaces+soign%C3%A9es;Web+%C2%B7+Python+%C2%B7+IA+en+local;Entre+la+France%2C+le+Togo+et+l%E2%80%99Irlande;En+recherche+d%E2%80%99alternance+%C2%B7+2027">
 
-<a href="https://blackkoffi.vercel.app"><img alt="Voir mon portfolio" src="https://img.shields.io/badge/Portfolio-Voir%20mon%20travail-B08A4E?style=for-the-badge&labelColor=1A1A1A"></a>
+<a href="https://portf-tau-ruby.vercel.app"><img alt="Voir mon portfolio" src="https://img.shields.io/badge/Portfolio-Voir%20mon%20travail-B08A4E?style=for-the-badge&labelColor=1A1A1A"></a>
 
 <a href="https://swikyai.com"><img alt="Swiky Agency" src="https://img.shields.io/badge/Swiky%20Agency-swikyai.com-B08A4E?style=flat-square&labelColor=1A1A1A"></a>
 <a href="https://instagram.com/erazal.2021"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%40erazal.2021-B08A4E?style=flat-square&labelColor=1A1A1A&logo=instagram&logoColor=E5C07B"></a>
